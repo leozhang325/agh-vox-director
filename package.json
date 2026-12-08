@@ -1,0 +1,60 @@
+{
+  "name": "@leozhang325/vox-director",
+  "version": "1.0.0",
+  "description": "Vox Director — an open-source Agent Skill that turns one topic into a finished Vox-style paper-collage explainer/ad video: script, collage keyframes, motion, voice-over, music and captions, automated end to end on the Atlas Cloud API + local ffmpeg. Works with Claude Code, Codex, and any SKILL.md agent.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "package.json",
+    "index.mjs",
+    "skills",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Vox Director",
+          "summary": "Vox Director for the AGH Harness workbench.",
+          "description": "Install with agh package add agh-vox-director.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Vox Director 插件",
+              "summary": "Vox Director 插件，用于 AGH Harness 工作台。",
+              "description": "使用 agh package add agh-vox-director 安装。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Vox Director",
+      "summary": "Vox Director for the AGH Harness workbench.",
+      "description": "Install with agh package add agh-vox-director.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Vox Director 插件",
+          "summary": "Vox Director 插件，用于 AGH Harness 工作台。",
+          "description": "使用 agh package add agh-vox-director 安装。"
+        }
+      }
+    }
+  },
+  "license": "MIT",
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
